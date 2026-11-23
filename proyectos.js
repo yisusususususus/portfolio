@@ -45,22 +45,52 @@ const PROYECTOS = [
     repo: "https://github.com/jesusfortuno/CocinandoJuntos",
     demo: "",
   },
+  {
+    titulo: "ZonaX",
+    tipo: "Tienda online · PHP",
+    descripcion:
+      "Tienda online completa en PHP con catálogo por categorías, productos destacados, carrito de compra y área de cliente, organizada con el patrón Modelo-Vista-Controlador.",
+    puntos: [
+      "Registro con verificación de email, inicio de sesión y recuperación de contraseña",
+      "Panel de administración para gestionar productos, usuarios y ver estadísticas",
+      "Base de datos MySQL con capa de modelos separada de los controladores",
+    ],
+    tecnologias: ["PHP", "MySQL", "MVC", "JavaScript", "HTML", "CSS"],
+    imagen: "assets/tienda.svg",
+    repo: "https://github.com/jesusfortuno/ZonaX",
+    demo: "",
+  },
+  {
+    titulo: "Ejercicios en C",
+    tipo: "Programación · Fundamentos",
+    descripcion:
+      "Colección de ejercicios de programación estructurada en C: tipos de datos, operadores, condicionales y bucles.",
+    puntos: [
+      "Cinco ejercicios organizados por carpetas, uno por commit",
+      "Base de lógica de programación y gestión de memoria",
+    ],
+    tecnologias: ["C", "Git"],
+    imagen: "assets/c.svg",
+    repo: "https://github.com/jesusfortuno/repositorio",
+    demo: "",
+  },
 ];
 
 const HABILIDADES = [
-  { grupo: "Frontend", items: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Vite"] },
-  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "MySQL", "Supabase", "JSON / XML"] },
-  { grupo: "Herramientas", items: ["Git y GitHub", "Docker", "WordPress", "Montaje de PC"] },
-  { grupo: "Marketing digital", items: ["SEO", "Google Ads", "Redes sociales"] },
+  { grupo: "Frontend", items: ["React", "JavaScript", "HTML", "CSS", "Bootstrap", "Tailwind CSS", "Vite"] },
+  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "MySQL", "MongoDB", "Supabase", "JSON / XML"] },
+  { grupo: "Herramientas", items: ["Git y GitHub", "Docker", "WordPress", "Canva", "Photoshop", "Excel"] },
+  { grupo: "Sistemas y redes", items: ["Windows", "Linux", "Redes y routers", "Montaje de PC", "Soporte técnico"] },
+  { grupo: "Marketing digital", items: ["SEO", "Google Analytics", "Google Ads", "Redes sociales"] },
 ];
 
 const TRAYECTORIA = [
-  { fecha: "2026", titulo: "Responsable de marketing digital", lugar: "Accesos Nordeste, S.L.",
+  { fecha: "2026", titulo: "Administrador de webs", lugar: "Accesos Nordeste, S.L.",
     texto: "Web corporativa con WordPress, SEO, campañas de Google Ads y redes sociales." },
   { fecha: "2023 – 2026", titulo: "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)", lugar: "Centre d'Estudis Roca",
     texto: "Desarrollo web full stack, bases de datos y despliegue de aplicaciones." },
   { fecha: "2025", titulo: "Administrador web", lugar: "Reset Soluciones, S.L.U.",
     texto: "Mantenimiento, actualización y funcionamiento de sitios web." },
-  { fecha: "2021 – 2023", titulo: "Ciclo Formativo de Grado Medio", lugar: "Institut Escola del Treball de Barcelona",
-    texto: "Base técnica en informática, sistemas y montaje de equipos." },
+  { fecha: "2021 – 2023", titulo: "Técnico en Sistemas Microinformáticos y Redes (SMR)", lugar: "Institut Escola del Treball de Barcelona",
+    texto: "Montaje y mantenimiento de equipos, sistemas operativos y redes locales." },
 ];
