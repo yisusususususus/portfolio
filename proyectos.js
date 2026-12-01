@@ -1,201 +1,86 @@
 // =====================================================================
 //  TUS DATOS Y PROYECTOS
-//  Para añadir un proyecto nuevo: copia uno de los bloques { ... },
-//  pégalo al principio de la lista PROYECTOS y cambia los textos.
-//  Guarda, haz commit y push: Cloudflare actualiza la web solo.
+//  Para añadir un proyecto: copia un bloque { ... } de PROYECTOS y cambia
+//  los textos. "fecha" en formato AAAA-MM; la lista se ordena sola.
+//  Guarda, haz commit y push y vuelve a publicar en Cloudflare.
 // =====================================================================
 
 const PERFIL = {
   nombre: "Jesús Manuel Fortuño",
-  rol: "Desarrollador Full Stack",
+  rol: "Desarrollador web · Técnico Superior DAW",
   ciudad: "L'Hospitalet de Llobregat, Barcelona",
   email: "jfortunoblanco@gmail.com",
   github: "https://github.com/yisusususususus",
-  linkedin: "", // pega aquí la URL de tu LinkedIn y aparecerá el botón
+  linkedin: "", // pega aquí la URL de tu LinkedIn y aparecerá el enlace
 };
 
 const PROYECTOS = [
-  {
-    titulo: "El Rincón del Libro",
-    tipo: "Tienda online · SPA",
-    descripcion:
-      "Librería online con catálogo de libros, cómics, manga y audiolibros. Incluye carrito de compra, registro e inicio de sesión, buscador, página de eventos, proceso de pago y modo oscuro.",
-    puntos: [
-      "Arquitectura por componentes, páginas y layouts con React Router",
-      "Estado global del carrito y del tema con Context API",
-      "Autenticación y base de datos con Supabase",
-    ],
-    tecnologias: ["React", "Vite", "React Router", "Tailwind CSS", "Supabase"],
-    imagen: "assets/rincon.jpg",
-    repo: "https://github.com/yisusususususus/el-rincon-del-libroo",
-    demo: "https://jesusfortuno-rincon.pages.dev",
-  },
-  {
-    titulo: "Cocinando Juntos",
-    tipo: "Proyecto final DAW · En equipo",
-    descripcion:
-      "Plataforma de recetas de seis países (España, Italia, Francia, Japón, China y Venezuela) desarrollada en equipo con metodología ágil por historias de usuario.",
-    puntos: [
-      "Panel de administración: gestión de usuarios, recetas, comentarios y estadísticas",
-      "Página de usuario con recetas guardadas y cambio de contraseña",
-      "Web multidioma, navegación por comida y dificultad, diseño responsive",
-      "Desarrollo por sprints con ramas por historia de usuario (repositorio de equipo: github.com/victormartin2/EjemploGit)",
-    ],
+  { fecha: "2025-05", fechaFin: "", titulo: "Clon de Spotify", tipo: "Web · En equipo",
+    descripcion: "Reproductor de música con álbumes y canciones, estado global con Pinia.",
+    tecnologias: ["Vue", "Pinia", "JavaScript"],
+    repo: "https://github.com/victormartin2/spotify", demo: "https://jesusfortuno-spotify.pages.dev" },
+  { fecha: "2025-02", fechaFin: "2025-05", titulo: "Cocinando Juntos", tipo: "Proyecto final DAW · En equipo",
+    descripcion: "Plataforma de recetas de seis países con panel de administración, área de usuario y multidioma. Desarrollo por sprints con Scrum.",
     tecnologias: ["JavaScript", "HTML", "CSS", "i18n", "Scrum"],
-    imagen: "assets/cocinando.jpg",
-    repo: "https://github.com/yisusususususus/CocinandoJuntos",
-    demo: "https://jesusfortuno-cocinando.pages.dev",
-  },
-  {
-    titulo: "ZonaX",
-    tipo: "Tienda online · PHP",
-    descripcion:
-      "Tienda online completa en PHP con catálogo por categorías, productos destacados, carrito de compra y área de cliente, organizada con el patrón Modelo-Vista-Controlador.",
-    puntos: [
-      "Registro con verificación de email, inicio de sesión y recuperación de contraseña",
-      "Panel de administración para gestionar productos, usuarios y ver estadísticas",
-      "Base de datos MySQL con capa de modelos separada de los controladores",
-    ],
-    tecnologias: ["PHP", "MySQL", "MVC", "JavaScript", "HTML", "CSS"],
-    imagen: "assets/tienda.svg",
-    repo: "https://github.com/yisusususususus/ZonaX",
-    demo: "",
-  },
-  {
-    titulo: "Clon de Spotify",
-    tipo: "Aplicación web · En equipo",
-    descripcion:
-      "Reproductor de música inspirado en Spotify, desarrollado en equipo con Vue. Muestra álbumes y canciones y permite reproducir música desde el navegador.",
-    puntos: [
-      "Interfaz por componentes con Vue",
-      "Estado global de álbumes y canciones con Pinia",
-      "Trabajo colaborativo con Git y ramas",
-    ],
-    tecnologias: ["Vue", "Pinia", "JavaScript", "CSS", "Git"],
-    imagen: "assets/spotify.svg",
-    repo: "https://github.com/victormartin2/spotify",
-    demo: "https://jesusfortuno-spotify.pages.dev",
-  },
-  {
-    titulo: "NeverTheLess",
-    tipo: "Videojuego · Novela visual",
-    descripcion:
-      "Novela visual interactiva en Python: la historia avanza por días y las decisiones del jugador cambian los diálogos y el desarrollo de la historia.",
-    puntos: [
-      "Menú principal, sistema de diálogos y elecciones A/B",
-      "Escenas y fondos que cambian según el día, con créditos finales",
-      "Código organizado en módulos (diálogos, personajes, escenas, botones)",
-    ],
-    tecnologias: ["Python", "Pygame"],
-    imagen: "assets/juego.svg",
-    repo: "https://github.com/yisusususususus/NeverTheLess",
-    demo: "https://jesusfortuno.pages.dev/juego/",
-  },
-  {
-    titulo: "Módulo Odoo: Biblioteca",
-    tipo: "ERP · Odoo",
-    descripcion:
-      "Módulo para el ERP Odoo que gestiona una biblioteca: catálogo de libros con ISBN y autor, socios y préstamos.",
-    puntos: [
-      "Modelos en Python para libros, socios y préstamos",
-      "Vistas y menús en XML",
-      "Permisos de acceso por modelo",
-    ],
+    repo: "https://github.com/yisusususususus/CocinandoJuntos", demo: "https://jesusfortuno-cocinando.pages.dev" },
+  { fecha: "2024-12", fechaFin: "2025-05", titulo: "ZonaX", tipo: "Tienda online",
+    descripcion: "Tienda con carrito, registro con verificación de email y panel de administración, con patrón MVC.",
+    tecnologias: ["PHP", "MySQL", "MVC"],
+    repo: "https://github.com/yisusususususus/ZonaX", demo: "" },
+  { fecha: "2025-04", fechaFin: "", titulo: "Ejercicios en C", tipo: "Programación",
+    descripcion: "Ejercicios de programación estructurada: tipos de datos, condicionales y bucles.",
+    tecnologias: ["C"],
+    repo: "https://github.com/yisusususususus/repositorio", demo: "" },
+  { fecha: "2025-03", fechaFin: "2025-04", titulo: "El Rincón del Libro", tipo: "Tienda online · SPA",
+    descripcion: "Librería online con catálogo, buscador, carrito, login y modo oscuro.",
+    tecnologias: ["React", "Vite", "Tailwind", "Supabase"],
+    repo: "https://github.com/yisusususususus/el-rincon-del-libroo", demo: "https://jesusfortuno-rincon.pages.dev" },
+  { fecha: "2024-04", fechaFin: "2024-05", titulo: "Módulo Odoo: Biblioteca", tipo: "ERP",
+    descripcion: "Gestión de libros, socios y préstamos: modelos en Python, vistas XML y permisos.",
     tecnologias: ["Odoo", "Python", "XML"],
-    imagen: "assets/odoo.svg",
-    repo: "https://github.com/yisusususususus/odoo-biblioteca",
-    demo: "",
-  },
-  {
-    titulo: "Script LDAP desde base de datos",
-    tipo: "Sistemas · Bash",
-    descripcion:
-      "Script en Bash que genera ficheros LDIF para importar usuarios y sucursales en un directorio LDAP a partir de una base de datos.",
-    puntos: [
-      "Extracción, ordenación y eliminación de duplicados con cat, sort y uniq",
-      "Generación automática de ficheros LDIF",
-    ],
+    repo: "https://github.com/yisusususususus/odoo-biblioteca", demo: "" },
+  { fecha: "2024-03", fechaFin: "2024-04", titulo: "Juego del Laberinto", tipo: "Videojuego · En pareja",
+    descripcion: "Juego de consola que carga laberintos desde ficheros y guarda récords, con pruebas.",
+    tecnologias: ["Java"],
+    repo: "https://github.com/yisusususususus/laberint", demo: "" },
+  { fecha: "2023-11", fechaFin: "2024-05", titulo: "Lenguajes de marcas", tipo: "Prácticas",
+    descripcion: "Maquetación, formularios, XML, JSON, Regex y json-server en Docker.",
+    tecnologias: ["HTML", "CSS", "XML", "JSON", "Docker"],
+    repo: "https://github.com/JesusFortunyo/Llenguatges-de-marques", demo: "https://jesusfortuno-marcas.pages.dev" },
+  { fecha: "2023-10", fechaFin: "2024-05", titulo: "+200 ejercicios de Java", tipo: "Programación",
+    descripcion: "De fundamentos a POO: control de flujo, cadenas, recursividad, clases, excepciones y tests. Más de 100 commits.",
+    tecnologias: ["Java", "POO", "Git"],
+    repo: "https://github.com/yisusususususus/introprg", demo: "" },
+  { fecha: "2023-03", fechaFin: "", titulo: "Script LDAP desde base de datos", tipo: "Sistemas",
+    descripcion: "Genera ficheros LDIF para importar usuarios y sucursales en LDAP.",
     tecnologias: ["Bash", "LDAP", "Linux"],
-    imagen: "assets/ldap.svg",
-    repo: "https://github.com/yisusususususus/script-ldap-bdd",
-    demo: "",
-  },
-  {
-    titulo: "Juego del Laberinto",
-    tipo: "Videojuego · Java · En pareja",
-    descripcion:
-      "Juego de laberinto en Java para consola, desarrollado en pareja y documentado. Carga los laberintos desde ficheros y guarda un registro de récords.",
-    puntos: [
-      "Lectura de laberintos desde ficheros .dat y récords en fichero de texto",
-      "Utilidades propias para el tratamiento de cadenas",
-      "Pruebas con ficheros de entrada y salida esperada",
-    ],
-    tecnologias: ["Java", "Ficheros", "Testing"],
-    imagen: "assets/laberinto.svg",
-    repo: "https://github.com/yisusususususus/laberint",
-    demo: "",
-  },
-  {
-    titulo: "Programación en Java: +200 ejercicios",
-    tipo: "Programación · Fundamentos y POO",
-    descripcion:
-      "Más de 200 ejercicios de Java del ciclo, ordenados por temas: desde operadores y bucles hasta programación orientada a objetos, excepciones, ficheros CSV y tests.",
-    puntos: [
-      "Estructuras de control, cadenas, recursividad y modularidad",
-      "Clases, encapsulación, constructores y documentación",
-      "Más de 100 commits: control de versiones desde el primer día",
-    ],
-    tecnologias: ["Java", "POO", "Git", "Bash"],
-    imagen: "assets/java.svg",
-    repo: "https://github.com/yisusususususus/introprg",
-    demo: "",
-  },
-  {
-    titulo: "Prácticas de lenguajes de marcas",
-    tipo: "Web · HTML, XML y JSON",
-    descripcion:
-      "Prácticas del módulo de lenguajes de marcas: maquetación con HTML y CSS, formularios y tablas, XML y JSON, expresiones regulares y servicios en Docker.",
-    puntos: [
-      "Formularios, tablas y posicionamiento con CSS",
-      "API de prueba con json-server desplegada en Docker",
-      "Bases de datos en contenedores Docker",
-    ],
-    tecnologias: ["HTML", "CSS", "XML", "JSON", "Docker", "Regex"],
-    imagen: "assets/marcas.svg",
-    repo: "https://github.com/JesusFortunyo/Llenguatges-de-marques",
-    demo: "https://jesusfortuno-marcas.pages.dev",
-  },
-  {
-    titulo: "Ejercicios en C",
-    tipo: "Programación · Fundamentos",
-    descripcion:
-      "Colección de ejercicios de programación estructurada en C: tipos de datos, operadores, condicionales y bucles.",
-    puntos: [
-      "Cinco ejercicios organizados por carpetas, uno por commit",
-      "Base de lógica de programación y gestión de memoria",
-    ],
-    tecnologias: ["C", "Git"],
-    imagen: "assets/c.svg",
-    repo: "https://github.com/yisusususususus/repositorio",
-    demo: "",
-  },
+    repo: "https://github.com/yisusususususus/script-ldap-bdd", demo: "" },
+  { fecha: "2023-02", fechaFin: "", titulo: "NeverTheLess", tipo: "Videojuego · Novela visual",
+    descripcion: "Historia por días en la que las decisiones del jugador cambian los diálogos.",
+    tecnologias: ["Python", "Pygame"],
+    repo: "https://github.com/yisusususususus/NeverTheLess", demo: "https://jesusfortuno.pages.dev/juego/" },
 ];
 
 const HABILIDADES = [
-  { grupo: "Frontend", items: ["React", "Vue", "JavaScript", "HTML", "CSS", "Bootstrap", "Tailwind CSS", "Vite"] },
-  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "Odoo", "MySQL", "MongoDB", "Supabase", "JSON / XML"] },
-  { grupo: "Herramientas", items: ["Git y GitHub", "Docker", "WordPress", "Canva", "Photoshop", "Excel"] },
-  { grupo: "Sistemas y redes", items: ["Windows", "Linux", "Redes y routers", "Montaje de PC", "Soporte técnico"] },
-  { grupo: "Marketing digital", items: ["SEO", "Google Analytics", "Google Ads", "Redes sociales"] },
+  { grupo: "Frontend", items: ["React", "Vue", "JavaScript", "HTML", "CSS", "Tailwind", "Bootstrap"] },
+  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "Odoo", "MySQL", "MongoDB", "Supabase"] },
+  { grupo: "Herramientas", items: ["Git", "Docker", "WordPress", "Vite", "Canva", "Photoshop"] },
+  { grupo: "Sistemas", items: ["Linux", "Windows", "Redes", "Bash", "Soporte técnico"] },
+  { grupo: "Marketing", items: ["SEO", "Google Analytics", "Google Ads", "Redes sociales"] },
 ];
 
 const TRAYECTORIA = [
-  { fecha: "2026", titulo: "Administrador de webs", lugar: "Accesos Nordeste, S.L.",
-    texto: "Web corporativa con WordPress, SEO, campañas de Google Ads y redes sociales." },
-  { fecha: "2023 – 2026", titulo: "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)", lugar: "Centre d'Estudis Roca",
-    texto: "Desarrollo web full stack, bases de datos y despliegue de aplicaciones." },
-  { fecha: "2025", titulo: "Administrador web", lugar: "Reset Soluciones, S.L.U.",
-    texto: "Mantenimiento, actualización y funcionamiento de sitios web." },
-  { fecha: "2021 – 2023", titulo: "Técnico en Sistemas Microinformáticos y Redes (SMR)", lugar: "Institut Escola del Treball de Barcelona",
-    texto: "Montaje y mantenimiento de equipos, sistemas operativos y redes locales." },
+  { fecha: "Ene – Sep 2026", titulo: "Administrador de webs", lugar: "Accesos Nordeste S.L.",
+    texto: "Web corporativa, SEO, Google Analytics y redes sociales." },
+  { fecha: "Ago 2025 – Ene 2026", titulo: "Asistente de tienda", lugar: "McDonald's",
+    texto: "Atención al cliente y trabajo en equipo." },
+  { fecha: "Jun – Dic 2025", titulo: "Administrador de webs", lugar: "Reset Soluciones S.L.U.",
+    texto: "Mantenimiento de webs de clientes y soporte técnico." },
+  { fecha: "Jul 2023 – Jun 2024", titulo: "Asistente de tienda", lugar: "Domino's Pizza",
+    texto: "Atención al cliente y preparación de pedidos." },
+];
+
+const FORMACION = [
+  { fecha: "2023 – 2026", titulo: "CFGS Desarrollo de Aplicaciones Web (DAW)", lugar: "Centre d'Estudis Roca" },
+  { fecha: "2021 – 2023", titulo: "CFGM Sistemas Microinformáticos y Redes (SMR)", lugar: "Institut Escola del Treball" },
 ];
