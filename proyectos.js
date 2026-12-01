@@ -44,7 +44,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "HTML", "CSS", "i18n", "Scrum"],
     imagen: "assets/cocinando.jpg",
     repo: "https://github.com/yisusususususus/CocinandoJuntos",
-    demo: "",
+    demo: "https://jesusfortuno-cocinando.pages.dev",
   },
   {
     titulo: "ZonaX",
@@ -74,7 +74,7 @@ const PROYECTOS = [
     tecnologias: ["Vue", "Pinia", "JavaScript", "CSS", "Git"],
     imagen: "assets/spotify.svg",
     repo: "https://github.com/victormartin2/spotify",
-    demo: "",
+    demo: "https://jesusfortuno-spotify.pages.dev",
   },
   {
     titulo: "NeverTheLess",
@@ -163,7 +163,7 @@ const PROYECTOS = [
     tecnologias: ["HTML", "CSS", "XML", "JSON", "Docker", "Regex"],
     imagen: "assets/marcas.svg",
     repo: "https://github.com/JesusFortunyo/Llenguatges-de-marques",
-    demo: "",
+    demo: "https://jesusfortuno-marcas.pages.dev",
   },
   {
     titulo: "Ejercicios en C",
