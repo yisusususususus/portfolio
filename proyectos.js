@@ -84,3 +84,24 @@ const FORMACION = [
   { fecha: "2023 – 2026", titulo: "CFGS Desarrollo de Aplicaciones Web (DAW)", lugar: "Centre d'Estudis Roca" },
   { fecha: "2021 – 2023", titulo: "CFGM Sistemas Microinformáticos y Redes (SMR)", lugar: "Institut Escola del Treball" },
 ];
+
+// Webs reales en las que he trabajado (pueden haber cambiado desde que me fui)
+const WEBS_EMPRESA = [
+  { empresa: "Accesos Nordeste S.L.", fecha: "Ene – Sep 2026", rol: "Administrador de webs",
+    texto: "Gestión, actualización y SEO de la red de webs de la empresa de persianas y puertas metálicas.",
+    webs: [
+      { nombre: "Accesos Nordeste", url: "https://accesosnordeste.es/", desc: "Web corporativa" },
+      { nombre: "Puertas Enrollables Garros", url: "https://puertasenrollablesgarros.com/", desc: "Puertas enrollables" },
+      { nombre: "Persianas Metálicas Ribera", url: "https://persianasmetalicasribera.com/", desc: "Reparación 24 h" },
+      { nombre: "Persianas de Local Barcelona", url: "https://persianasdelocalbarcelona.es/", desc: "Persianas de local" },
+      { nombre: "Reparación de Persianas de Local", url: "https://reparaciondepersianasdelocal.es/", desc: "Reparación" },
+      { nombre: "Persianas Metálicas de Local", url: "https://persianasmetalicasdelocal.es/", desc: "Persianas metálicas" },
+      { nombre: "Automatización Puertas Enrollables", url: "https://automatizacionpuertasenrollables.es/", desc: "Motorización" },
+      { nombre: "Enrollables Pro", url: "https://enrollablespro.es/", desc: "Instalación y reparación" },
+    ] },
+  { empresa: "Reset Soluciones S.L.U.", fecha: "Jun – Dic 2025", rol: "Administrador de webs",
+    texto: "Mantenimiento y actualización de webs de clientes.",
+    webs: [
+      { nombre: "Hanspeter", url: "https://hanspeter.es/", desc: "Tienda de flores y plantas artificiales" },
+    ] },
+];

@@ -129,6 +129,20 @@ h1, h2, h3, .logo { font-family: "Space Grotesk", sans-serif; }
 .mas { margin-top: 26px; color: var(--suave); }
 .mas a { color: var(--acento-2); font-weight: 600; }
 
+/* Webs de empresa */
+.nota { color: var(--suave); margin: -18px 0 22px; font-size: 0.93rem; }
+.empresas { display: grid; gap: 18px; }
+.empresa { border: 1px solid var(--borde); border-radius: 16px; background: var(--card); padding: 22px 24px; box-shadow: var(--sombra); }
+.empresa h3 { font-size: 1.2rem; }
+.empresa .fecha { flex: none; font-size: 0.75rem; font-weight: 600; color: var(--suave); border: 1px solid var(--borde); border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+.empresa-texto { color: var(--suave); font-size: 0.93rem; margin: 6px 0 14px; }
+.webs { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.webs a { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--borde); transition: border-color 0.2s, transform 0.2s; }
+.webs a:hover { border-color: var(--acento-2); transform: translateY(-2px); }
+.web-nombre { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.9rem; }
+.web-nombre svg { width: 13px; height: 13px; color: var(--acento-2); }
+.web-url { color: var(--suave); font-size: 0.78rem; overflow-wrap: anywhere; }
+
 /* Habilidades */
 .habilidades { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
 .grupo { border: 1px solid var(--borde); border-radius: 16px; padding: 18px; background: var(--card); }

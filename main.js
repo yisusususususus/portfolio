@@ -41,6 +41,22 @@ $("#lista-proyectos").innerHTML = ordenados.map((p, i) => `
     </div>
   </article>`).join("");
 
+// Webs de empresa
+$("#lista-webs").innerHTML = WEBS_EMPRESA.map((e) => `
+  <div class="empresa revelar">
+    <div class="cabeza">
+      <h3>${esc(e.empresa)}</h3>
+      <span class="fecha">${esc(e.fecha)}</span>
+    </div>
+    <p class="empresa-texto">${esc(e.rol)} · ${esc(e.texto)}</p>
+    <ul class="webs">${e.webs.map((w) => `
+      <li><a href="${esc(w.url)}" target="_blank" rel="noopener">
+        <span class="web-nombre">${esc(w.nombre)} ${ICONOS.web}</span>
+        <span class="web-url">${esc(w.url.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</span>
+      </a></li>`).join("")}
+    </ul>
+  </div>`).join("");
+
 // Habilidades
 $("#lista-habilidades").innerHTML = HABILIDADES.map((h) => `
   <div class="grupo revelar">
