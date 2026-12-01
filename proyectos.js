@@ -28,7 +28,7 @@ const PROYECTOS = [
     tecnologias: ["React", "Vite", "React Router", "Tailwind CSS", "Supabase"],
     imagen: "assets/rincon.jpg",
     repo: "https://github.com/yisusususususus/el-rincon-del-libroo",
-    demo: "",
+    demo: "https://jesusfortuno-rincon.pages.dev",
   },
   {
     titulo: "Cocinando Juntos",
@@ -89,7 +89,7 @@ const PROYECTOS = [
     tecnologias: ["Python", "Pygame"],
     imagen: "assets/juego.svg",
     repo: "https://github.com/yisusususususus/NeverTheLess",
-    demo: "",
+    demo: "https://jesusfortuno.pages.dev/juego/",
   },
   {
     titulo: "Módulo Odoo: Biblioteca",
@@ -132,7 +132,7 @@ const PROYECTOS = [
     ],
     tecnologias: ["Java", "Ficheros", "Testing"],
     imagen: "assets/laberinto.svg",
-    repo: "",
+    repo: "https://github.com/yisusususususus/laberint",
     demo: "",
   },
   {
@@ -147,7 +147,7 @@ const PROYECTOS = [
     ],
     tecnologias: ["Java", "POO", "Git", "Bash"],
     imagen: "assets/java.svg",
-    repo: "",
+    repo: "https://github.com/yisusususususus/introprg",
     demo: "",
   },
   {
