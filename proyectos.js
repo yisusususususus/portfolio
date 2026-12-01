@@ -10,7 +10,7 @@ const PERFIL = {
   rol: "Desarrollador Full Stack",
   ciudad: "L'Hospitalet de Llobregat, Barcelona",
   email: "jfortunoblanco@gmail.com",
-  github: "https://github.com/jesusfortuno",
+  github: "https://github.com/yisusususususus",
   linkedin: "", // pega aquí la URL de tu LinkedIn y aparecerá el botón
 };
 
@@ -27,7 +27,7 @@ const PROYECTOS = [
     ],
     tecnologias: ["React", "Vite", "React Router", "Tailwind CSS", "Supabase"],
     imagen: "assets/rincon.jpg",
-    repo: "https://github.com/jesusfortuno/el-rincon-del-libroo",
+    repo: "https://github.com/yisusususususus/el-rincon-del-libroo",
     demo: "",
   },
   {
@@ -39,10 +39,11 @@ const PROYECTOS = [
       "Panel de administración: gestión de usuarios, recetas, comentarios y estadísticas",
       "Página de usuario con recetas guardadas y cambio de contraseña",
       "Web multidioma, navegación por comida y dificultad, diseño responsive",
+      "Desarrollo por sprints con ramas por historia de usuario (repositorio de equipo: github.com/victormartin2/EjemploGit)",
     ],
     tecnologias: ["JavaScript", "HTML", "CSS", "i18n", "Scrum"],
     imagen: "assets/cocinando.jpg",
-    repo: "https://github.com/jesusfortuno/CocinandoJuntos",
+    repo: "https://github.com/yisusususususus/CocinandoJuntos",
     demo: "",
   },
   {
@@ -57,7 +58,111 @@ const PROYECTOS = [
     ],
     tecnologias: ["PHP", "MySQL", "MVC", "JavaScript", "HTML", "CSS"],
     imagen: "assets/tienda.svg",
-    repo: "https://github.com/jesusfortuno/ZonaX",
+    repo: "https://github.com/yisusususususus/ZonaX",
+    demo: "",
+  },
+  {
+    titulo: "Clon de Spotify",
+    tipo: "Aplicación web · En equipo",
+    descripcion:
+      "Reproductor de música inspirado en Spotify, desarrollado en equipo con Vue. Muestra álbumes y canciones y permite reproducir música desde el navegador.",
+    puntos: [
+      "Interfaz por componentes con Vue",
+      "Estado global de álbumes y canciones con Pinia",
+      "Trabajo colaborativo con Git y ramas",
+    ],
+    tecnologias: ["Vue", "Pinia", "JavaScript", "CSS", "Git"],
+    imagen: "assets/spotify.svg",
+    repo: "https://github.com/victormartin2/spotify",
+    demo: "",
+  },
+  {
+    titulo: "NeverTheLess",
+    tipo: "Videojuego · Novela visual",
+    descripcion:
+      "Novela visual interactiva en Python: la historia avanza por días y las decisiones del jugador cambian los diálogos y el desarrollo de la historia.",
+    puntos: [
+      "Menú principal, sistema de diálogos y elecciones A/B",
+      "Escenas y fondos que cambian según el día, con créditos finales",
+      "Código organizado en módulos (diálogos, personajes, escenas, botones)",
+    ],
+    tecnologias: ["Python", "Pygame"],
+    imagen: "assets/juego.svg",
+    repo: "https://github.com/yisusususususus/NeverTheLess",
+    demo: "",
+  },
+  {
+    titulo: "Módulo Odoo: Biblioteca",
+    tipo: "ERP · Odoo",
+    descripcion:
+      "Módulo para el ERP Odoo que gestiona una biblioteca: catálogo de libros con ISBN y autor, socios y préstamos.",
+    puntos: [
+      "Modelos en Python para libros, socios y préstamos",
+      "Vistas y menús en XML",
+      "Permisos de acceso por modelo",
+    ],
+    tecnologias: ["Odoo", "Python", "XML"],
+    imagen: "assets/odoo.svg",
+    repo: "https://github.com/yisusususususus/odoo-biblioteca",
+    demo: "",
+  },
+  {
+    titulo: "Script LDAP desde base de datos",
+    tipo: "Sistemas · Bash",
+    descripcion:
+      "Script en Bash que genera ficheros LDIF para importar usuarios y sucursales en un directorio LDAP a partir de una base de datos.",
+    puntos: [
+      "Extracción, ordenación y eliminación de duplicados con cat, sort y uniq",
+      "Generación automática de ficheros LDIF",
+    ],
+    tecnologias: ["Bash", "LDAP", "Linux"],
+    imagen: "assets/ldap.svg",
+    repo: "https://github.com/yisusususususus/script-ldap-bdd",
+    demo: "",
+  },
+  {
+    titulo: "Juego del Laberinto",
+    tipo: "Videojuego · Java · En pareja",
+    descripcion:
+      "Juego de laberinto en Java para consola, desarrollado en pareja y documentado. Carga los laberintos desde ficheros y guarda un registro de récords.",
+    puntos: [
+      "Lectura de laberintos desde ficheros .dat y récords en fichero de texto",
+      "Utilidades propias para el tratamiento de cadenas",
+      "Pruebas con ficheros de entrada y salida esperada",
+    ],
+    tecnologias: ["Java", "Ficheros", "Testing"],
+    imagen: "assets/laberinto.svg",
+    repo: "",
+    demo: "",
+  },
+  {
+    titulo: "Programación en Java: +200 ejercicios",
+    tipo: "Programación · Fundamentos y POO",
+    descripcion:
+      "Más de 200 ejercicios de Java del ciclo, ordenados por temas: desde operadores y bucles hasta programación orientada a objetos, excepciones, ficheros CSV y tests.",
+    puntos: [
+      "Estructuras de control, cadenas, recursividad y modularidad",
+      "Clases, encapsulación, constructores y documentación",
+      "Más de 100 commits: control de versiones desde el primer día",
+    ],
+    tecnologias: ["Java", "POO", "Git", "Bash"],
+    imagen: "assets/java.svg",
+    repo: "",
+    demo: "",
+  },
+  {
+    titulo: "Prácticas de lenguajes de marcas",
+    tipo: "Web · HTML, XML y JSON",
+    descripcion:
+      "Prácticas del módulo de lenguajes de marcas: maquetación con HTML y CSS, formularios y tablas, XML y JSON, expresiones regulares y servicios en Docker.",
+    puntos: [
+      "Formularios, tablas y posicionamiento con CSS",
+      "API de prueba con json-server desplegada en Docker",
+      "Bases de datos en contenedores Docker",
+    ],
+    tecnologias: ["HTML", "CSS", "XML", "JSON", "Docker", "Regex"],
+    imagen: "assets/marcas.svg",
+    repo: "https://github.com/JesusFortunyo/Llenguatges-de-marques",
     demo: "",
   },
   {
@@ -71,14 +176,14 @@ const PROYECTOS = [
     ],
     tecnologias: ["C", "Git"],
     imagen: "assets/c.svg",
-    repo: "https://github.com/jesusfortuno/repositorio",
+    repo: "https://github.com/yisusususususus/repositorio",
     demo: "",
   },
 ];
 
 const HABILIDADES = [
-  { grupo: "Frontend", items: ["React", "JavaScript", "HTML", "CSS", "Bootstrap", "Tailwind CSS", "Vite"] },
-  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "MySQL", "MongoDB", "Supabase", "JSON / XML"] },
+  { grupo: "Frontend", items: ["React", "Vue", "JavaScript", "HTML", "CSS", "Bootstrap", "Tailwind CSS", "Vite"] },
+  { grupo: "Backend y datos", items: ["Java", "Python", "PHP", "C", "Odoo", "MySQL", "MongoDB", "Supabase", "JSON / XML"] },
   { grupo: "Herramientas", items: ["Git y GitHub", "Docker", "WordPress", "Canva", "Photoshop", "Excel"] },
   { grupo: "Sistemas y redes", items: ["Windows", "Linux", "Redes y routers", "Montaje de PC", "Soporte técnico"] },
   { grupo: "Marketing digital", items: ["SEO", "Google Analytics", "Google Ads", "Redes sociales"] },
