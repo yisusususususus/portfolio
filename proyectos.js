@@ -11,7 +11,7 @@ const PERFIL = {
   ciudad: "L'Hospitalet de Llobregat, Barcelona",
   email: "jfortunoblanco@gmail.com",
   github: "https://github.com/yisusususususus",
-  linkedin: "", // pega aquí la URL de tu LinkedIn y aparecerá el enlace
+  linkedin: "https://www.linkedin.com/in/jesus-manuel-fortu%C3%B1o-blanco-ab4b55281/",
 };
 
 const PROYECTOS = [
