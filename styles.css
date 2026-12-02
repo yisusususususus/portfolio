@@ -29,7 +29,7 @@ a { color: var(--azul); }
 .lateral-interior { min-height: 100%; display: flex; flex-direction: column; gap: 40px; padding: 44px 34px 32px; }
 .estado { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 0.75rem; color: #b7c0ca; border: 1px solid #3e4c59; padding: 4px 10px; border-radius: 3px; }
 .punto { width: 8px; height: 8px; border-radius: 50%; background: #3fb950; }
-.lateral h1 { color: #fff; font-size: 2.05rem; line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; margin-top: 20px; }
+.lateral h1 { color: #fff; font-size: 2.05rem; line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; }
 .rol { margin-top: 10px; font-weight: 600; color: #fff; display: inline-block; border-bottom: 3px solid var(--rojo); padding-bottom: 2px; }
 .intro { margin-top: 16px; font-size: 0.93rem; color: #b7c0ca; }
 
@@ -93,7 +93,9 @@ h2 { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; line-height: 
 
 /* Webs de empresa */
 .empresa { padding: 20px 22px; margin-bottom: 16px; }
-.empresa-cabeza { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.empresa-cabeza { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+.empresa > .tecnologias { margin: 0 0 12px !important; }
+.mas-webs { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--linea); color: var(--gris); font-size: 0.88rem; font-style: italic; }
 .empresa h3 { font-size: 1.15rem; font-weight: 700; }
 .webs { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 28px; }
 .webs a { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "dominio flecha" "desc flecha"; padding: 9px 2px; border-bottom: 1px solid var(--linea); text-decoration: none; color: var(--texto); }

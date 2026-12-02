@@ -67,9 +67,11 @@ $("#lista-webs").innerHTML = WEBS_EMPRESA.map((e) => `
       </div>
       <span class="fecha">${esc(e.fecha)}</span>
     </div>
+    ${e.tecnologias ? `<p class="tecnologias">${e.tecnologias.map((t) => `<span>${esc(t)}</span>`).join("")}</p>` : ""}
     <ul class="webs">${e.webs.map((w) => `
       <li>${ext(w.url, `<span class="dominio">${esc(w.url.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</span><span class="desc">${esc(w.desc)}</span><span class="flecha">↗</span>`)}</li>`).join("")}
     </ul>
+    ${e.mas ? `<p class="mas-webs">+ ${esc(e.mas)}</p>` : ""}
   </div>`).join("");
 
 // Experiencia y formación

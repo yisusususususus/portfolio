@@ -88,7 +88,9 @@ const FORMACION = [
 // Webs reales en las que he trabajado (pueden haber cambiado desde que me fui)
 const WEBS_EMPRESA = [
   { empresa: "Accesos Nordeste S.L.", fecha: "Ene – Sep 2026", rol: "Administrador de webs",
-    texto: "Gestión, actualización y SEO de la red de webs de la empresa de persianas y puertas metálicas.",
+    texto: "Gestión, actualización y SEO de la red de webs de la empresa de persianas y puertas metálicas. La mayoría están hechas con WordPress y algunas con código a medida.",
+    tecnologias: ["WordPress", "HTML", "CSS", "JavaScript", "PHP", "SEO", "Google Analytics"],
+    mas: "Además de estas, trabajé en más webs de la empresa que no aparecen aquí.",
     webs: [
       { nombre: "Accesos Nordeste", url: "https://accesosnordeste.es/", desc: "Web corporativa" },
       { nombre: "Puertas Enrollables Garros", url: "https://puertasenrollablesgarros.com/", desc: "Puertas enrollables" },
@@ -100,7 +102,8 @@ const WEBS_EMPRESA = [
       { nombre: "Enrollables Pro", url: "https://enrollablespro.es/", desc: "Instalación y reparación" },
     ] },
   { empresa: "Reset Soluciones S.L.U.", fecha: "Jun – Dic 2025", rol: "Administrador de webs",
-    texto: "Mantenimiento y actualización de webs de clientes.",
+    texto: "Mantenimiento y actualización de webs de clientes, hechas con WordPress.",
+    tecnologias: ["WordPress", "SEO", "Soporte técnico"],
     webs: [
       { nombre: "Hanspeter", url: "https://hanspeter.es/", desc: "Tienda de flores y plantas artificiales" },
     ] },
