@@ -3,90 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jesús Manuel Fortuño · Desarrollador web</title>
-  <meta name="description" content="Portafolio de Jesús Manuel Fortuño, desarrollador web (DAW) en Barcelona. 11 proyectos con React, Vue, PHP, Java, Python y MySQL, con demos en vivo.">
-  <meta property="og:title" content="Jesús Manuel Fortuño · Desarrollador web">
-  <meta property="og:description" content="Proyectos con React, JavaScript, Java, Python y MySQL.">
+  <title>Jesús Manuel Fortuño Blanco · Desarrollador web</title>
+  <meta name="description" content="Jesús Manuel Fortuño Blanco, desarrollador web (Técnico Superior en DAW) en Barcelona. Proyectos con React, Vue, PHP, Java, Python y MySQL, y webs de empresa en producción.">
+  <meta property="og:title" content="Jesús Manuel Fortuño Blanco · Desarrollador web">
+  <meta property="og:description" content="Proyectos con React, Vue, PHP, Java, Python y MySQL, y webs de empresa en producción.">
   <link rel="canonical" href="https://jesusfortuno.pages.dev/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236d5dfc'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>JF</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='10' fill='%231f3a5f'/><text x='50' y='64' font-size='42' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'>JF</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="nav">
-    <a href="#inicio" class="logo">JF<span>.</span></a>
-    <nav>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#webs">Webs</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <button class="tema" id="tema" aria-label="Cambiar tema claro/oscuro">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
+  <header class="barra">
+    <div class="contenedor barra-interior">
+      <a href="#inicio" class="marca">Jesús M. Fortuño</a>
+      <nav>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#webs">Webs</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="blob b1"></div><div class="blob b2"></div>
-      <p class="saludo">Hola, soy</p>
+  <main class="contenedor">
+    <section class="presentacion" id="inicio">
       <h1 id="nombre"></h1>
-      <h2 class="rol"><span id="rol"></span><span class="cursor">|</span></h2>
+      <p class="rol" id="rol"></p>
       <p class="intro">
-        Técnico Superior en <strong>Desarrollo de Aplicaciones Web</strong>. Construyo webs y aplicaciones
-        de principio a fin, desde la interfaz en React o Vue hasta la base de datos, y aprendo cada tecnología
-        que el proyecto necesite.
+        Técnico Superior en Desarrollo de Aplicaciones Web y Técnico en Sistemas Microinformáticos y Redes.
+        He trabajado como administrador de webs, con mantenimiento, SEO y soporte técnico, y desarrollo
+        aplicaciones web de principio a fin, desde la interfaz hasta la base de datos.
       </p>
-      <div class="ctas">
-        <a href="#proyectos" class="btn primario">Ver proyectos</a>
-        <a href="#contacto" class="btn">Contactar</a>
+      <p class="datos" id="datos"></p>
+      <div class="botones">
+        <a href="#proyectos" class="boton principal">Ver proyectos</a>
+        <a class="boton" id="boton-email">Contactar</a>
       </div>
-      <p class="ubicacion" id="ciudad"></p>
     </section>
 
     <section id="proyectos">
-      <h2 class="titulo"><span>01</span> Proyectos</h2>
+      <h2>Proyectos</h2>
       <div class="proyectos" id="lista-proyectos"></div>
-      <p class="mas">Más código en <a id="link-github" target="_blank" rel="noopener">mi GitHub →</a></p>
+      <p class="mas">Todo el código está en <a id="link-github" target="_blank" rel="noopener">GitHub</a>.</p>
     </section>
 
     <section id="webs">
-      <h2 class="titulo"><span>02</span> Webs en las que he trabajado</h2>
+      <h2>Webs en las que he trabajado</h2>
       <p class="nota">Webs reales de las empresas donde he trabajado como administrador web. Pueden haber cambiado desde que terminé.</p>
-      <div class="empresas" id="lista-webs"></div>
+      <div id="lista-webs"></div>
     </section>
 
-    <section id="habilidades">
-      <h2 class="titulo"><span>03</span> Habilidades</h2>
-      <div class="habilidades" id="lista-habilidades"></div>
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <ul class="filas" id="lista-trayectoria"></ul>
     </section>
 
-    <section id="trayectoria">
-      <h2 class="titulo"><span>04</span> Trayectoria</h2>
-      <div class="dos-columnas">
-        <div>
-          <h3 class="subtitulo">Experiencia</h3>
-          <ol class="timeline" id="lista-trayectoria"></ol>
-        </div>
-        <div>
-          <h3 class="subtitulo">Formación</h3>
-          <ol class="timeline" id="lista-formacion"></ol>
-        </div>
-      </div>
+    <section>
+      <h2>Formación</h2>
+      <ul class="filas" id="lista-formacion"></ul>
     </section>
 
-    <section id="contacto" class="contacto">
-      <h2 class="titulo"><span>05</span> Contacto</h2>
-      <p>¿Tienes un proyecto o una vacante? Escríbeme y te respondo lo antes posible.</p>
-      <a class="btn primario grande" id="link-email"></a>
-      <div class="redes" id="redes"></div>
+    <section>
+      <h2>Conocimientos</h2>
+      <dl class="conocimientos" id="lista-habilidades"></dl>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Estoy buscando mi próxima oportunidad como desarrollador web. Pueden escribirme a:</p>
+      <ul class="contacto" id="lista-contacto"></ul>
     </section>
   </main>
 
-  <footer>© <span id="anio"></span> Jesús Manuel Fortuño · Hecho a mano con HTML, CSS y JavaScript</footer>
+  <footer>
+    <div class="contenedor">© <span id="anio"></span> Jesús Manuel Fortuño Blanco</div>
+  </footer>
 
   <script src="proyectos.js"></script>
   <script src="main.js"></script>
