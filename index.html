@@ -8,86 +8,72 @@
   <meta property="og:title" content="Jesús Manuel Fortuño Blanco · Desarrollador web">
   <meta property="og:description" content="Proyectos con React, Vue, PHP, Java, Python y MySQL, y webs de empresa en producción.">
   <link rel="canonical" href="https://jesusfortuno.pages.dev/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231f4e9e'/><text x='50' y='67' font-size='48' font-family='Arial' font-weight='900' fill='white' text-anchor='middle'>JF</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%231f2933'/><rect x='14' y='72' width='72' height='8' fill='%23d1363a'/><text x='50' y='60' font-size='44' font-family='Arial' font-weight='800' fill='white' text-anchor='middle'>JF</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="barra">
-    <div class="contenedor barra-interior">
-      <a href="#inicio" class="marca">JF<span>/</span>dev</a>
-      <nav>
+  <aside class="lateral">
+    <div class="lateral-interior">
+      <div class="identidad">
+        <p class="estado"><span class="punto"></span>Disponible para trabajar</p>
+        <h1>Jesús Manuel<br>Fortuño Blanco</h1>
+        <p class="rol">Desarrollador web</p>
+        <p class="intro">Técnico Superior en DAW y Técnico en SMR. Desarrollo aplicaciones web completas y he mantenido webs reales de empresa.</p>
+      </div>
+
+      <nav class="menu" id="menu">
         <a href="#proyectos">Proyectos</a>
-        <a href="#webs">Webs</a>
+        <a href="#webs">Webs de empresa</a>
         <a href="#experiencia">Experiencia</a>
-        <a href="#contacto" class="nav-contacto">Contacto</a>
+        <a href="#conocimientos">Conocimientos</a>
       </nav>
+
+      <ul class="contacto-lateral" id="contacto-lateral"></ul>
     </div>
-  </header>
+  </aside>
 
-  <main class="contenedor">
-    <section class="presentacion" id="inicio">
-      <p class="estado"><span class="punto"></span> Disponible para trabajar · Barcelona</p>
-      <h1>Jesús Manuel<br>Fortuño Blanco</h1>
-      <p class="rol">Desarrollador web <mark>full stack</mark></p>
-      <p class="intro">
-        Técnico Superior en Desarrollo de Aplicaciones Web y Técnico en Sistemas Microinformáticos y Redes.
-        He mantenido webs reales de empresa (SEO, analítica y soporte) y desarrollo aplicaciones
-        de principio a fin, desde la interfaz hasta la base de datos.
-      </p>
-      <div class="botones">
-        <a href="#proyectos" class="boton principal">Ver proyectos ↓</a>
-        <a class="boton" id="boton-email">Escríbeme</a>
-      </div>
-      <dl class="cifras" id="cifras"></dl>
-    </section>
-
+  <main class="contenido">
     <section id="proyectos">
-      <div class="seccion-cabeza">
+      <header class="seccion-cabeza">
+        <p class="etiqueta">01 · Trabajo propio</p>
         <h2>Proyectos</h2>
-        <span class="contador" id="n-proyectos"></span>
-      </div>
-      <div class="proyectos" id="lista-proyectos"></div>
+      </header>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar proyectos"></div>
+      <div class="panel" id="lista-proyectos"></div>
       <p class="mas">Todo el código está en <a id="link-github" target="_blank" rel="noopener">GitHub</a>.</p>
     </section>
 
     <section id="webs">
-      <div class="seccion-cabeza">
-        <h2>Webs en las que he trabajado</h2>
-        <span class="contador" id="n-webs"></span>
-      </div>
+      <header class="seccion-cabeza">
+        <p class="etiqueta">02 · En producción</p>
+        <h2>Webs de empresa</h2>
+      </header>
       <p class="nota">Webs reales de las empresas donde he trabajado como administrador web. Pueden haber cambiado desde que terminé.</p>
-      <div class="empresas" id="lista-webs"></div>
+      <div id="lista-webs"></div>
     </section>
 
-    <section id="experiencia" class="dos">
-      <div>
-        <div class="seccion-cabeza"><h2>Experiencia</h2></div>
-        <ul class="filas" id="lista-trayectoria"></ul>
-      </div>
-      <div>
-        <div class="seccion-cabeza"><h2>Formación</h2></div>
-        <ul class="filas" id="lista-formacion"></ul>
-        <div class="seccion-cabeza espacio"><h2>Conocimientos</h2></div>
-        <dl class="conocimientos" id="lista-habilidades"></dl>
-      </div>
+    <section id="experiencia">
+      <header class="seccion-cabeza">
+        <p class="etiqueta">03 · Trayectoria</p>
+        <h2>Experiencia y formación</h2>
+      </header>
+      <div class="panel" id="lista-trayectoria"></div>
+      <div class="panel formacion" id="lista-formacion"></div>
     </section>
 
-    <section id="contacto" class="contacto">
-      <p class="contacto-pre">¿Hablamos?</p>
-      <a class="contacto-email" id="contacto-email"></a>
-      <p class="contacto-links" id="contacto-links"></p>
+    <section id="conocimientos">
+      <header class="seccion-cabeza">
+        <p class="etiqueta">04 · Herramientas</p>
+        <h2>Conocimientos</h2>
+      </header>
+      <div class="conocimientos" id="lista-habilidades"></div>
     </section>
+
+    <footer>© <span id="anio"></span> Jesús Manuel Fortuño Blanco · Hecho a mano con HTML, CSS y JavaScript</footer>
   </main>
-
-  <footer>
-    <div class="contenedor pie">
-      <span>© <span id="anio"></span> Jesús Manuel Fortuño Blanco</span>
-      <span>Hecho a mano con HTML, CSS y JavaScript</span>
-    </div>
-  </footer>
 
   <script src="proyectos.js"></script>
   <script src="main.js"></script>
